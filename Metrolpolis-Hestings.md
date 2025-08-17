@@ -16,3 +16,7 @@ Student: can you teach me Metropolis–Hastings--its purpose and how it works st
 <img width="1670" height="780" alt="image" src="https://github.com/user-attachments/assets/0e83c2f2-a2e4-4a82-ab0c-a65064c6bfbd" />
 <img width="1508" height="728" alt="image" src="https://github.com/user-attachments/assets/639bd7ca-d954-4b5b-81b7-66f8c2866f46" />
 <img width="1568" height="524" alt="image" src="https://github.com/user-attachments/assets/16a014e6-68eb-43c3-9805-07f6a230c25d" />
+
+# Teacher G
+<img width="1620" height="930" alt="image" src="https://github.com/user-attachments/assets/575dd963-245e-4fd9-9d02-f0f22a2bda35" />
+<img width="1632" height="554" alt="image" src="https://github.com/user-attachments/assets/33df2acc-b9e0-43e9-94c1-c44036053594" />
