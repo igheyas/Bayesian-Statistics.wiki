@@ -20,3 +20,22 @@ Student: can you teach me Metropolis–Hastings--its purpose and how it works st
 # Teacher G
 <img width="1620" height="930" alt="image" src="https://github.com/user-attachments/assets/575dd963-245e-4fd9-9d02-f0f22a2bda35" />
 <img width="1632" height="554" alt="image" src="https://github.com/user-attachments/assets/33df2acc-b9e0-43e9-94c1-c44036053594" />
+<img width="1584" height="886" alt="image" src="https://github.com/user-attachments/assets/ebb58371-bc68-41aa-8873-d0dc4e9e66ff" />
+<img width="1830" height="866" alt="image" src="https://github.com/user-attachments/assets/60478933-9674-4552-9fc0-39912debe26d" />
+<img width="1610" height="930" alt="image" src="https://github.com/user-attachments/assets/1c99ff3d-a1f9-4d65-9537-348f4d37e406" />
+<img width="1640" height="380" alt="image" src="https://github.com/user-attachments/assets/9ab548bd-9c83-4e77-a0cd-3e391482a8ab" />
+<img width="1948" height="918" alt="image" src="https://github.com/user-attachments/assets/55907f9c-e7cd-433f-8c12-3d1eb3943fad" />
+
+# Teacher L
+<img width="1480" height="364" alt="image" src="https://github.com/user-attachments/assets/b32fe0c3-a1db-480a-be16-924c0c3e6754" />
+<img width="1164" height="562" alt="image" src="https://github.com/user-attachments/assets/402bc88a-1577-4aeb-a33e-ff372710841b" />
+
+The Metropolis-Hastings (MH) algorithm is a widely used Markov Chain Monte Carlo (MCMC) technique that generates samples from complex probability distributions, especially when direct sampling is difficult or computationally expensive. It functions by constructing a Markov chain whose stationary distribution matches the desired target distribution​. This algorithm has roots in statistical physics from the 1950s by Metropolis and colleagues, and was later extended by Hastings in the 1970s to include arbitrary proposal distributions, which expanded its application in Bayesian statistics. The significance of the MH algorithm in Bayesian statistics is considerable, as it provided a practical method for sampling from high-dimensional posterior distributions, making Bayesian methods more accessible for various applications where analytical solutions were not feasible.
+
+To understand how the Metropolis-Hastings algorithm works, you can follow these stages:
+
+<img width="1570" height="780" alt="image" src="https://github.com/user-attachments/assets/dc2d2f20-df9e-4072-8a87-756a01442cf3" />
+<img width="1592" height="924" alt="image" src="https://github.com/user-attachments/assets/f239b4b0-ce05-44cc-b991-e4195549c3eb" />
+<img width="1580" height="646" alt="image" src="https://github.com/user-attachments/assets/4749d884-6437-4a24-93fd-383e5d5b5f78" />
+<img width="1576" height="724" alt="image" src="https://github.com/user-attachments/assets/09b85d52-555b-437f-8deb-d657c599f679" />
+<img width="1594" height="728" alt="image" src="https://github.com/user-attachments/assets/3fe1a922-35f9-49dd-988f-6b9e8601a0a7" />
