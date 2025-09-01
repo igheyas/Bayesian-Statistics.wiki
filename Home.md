@@ -43,7 +43,7 @@ Posterior predictive distributions
 
 Monte Carlo methods: importance sampling, rejection sampling
 
-Markov Chain Monte Carlo (MCMC): [Metropolis–Hastings] (), [Gibbs sampling](https://github.com/igheyas/Bayesian-Statistics/wiki/Gibbs-Sampling)
+Markov Chain Monte Carlo (MCMC): [Metropolis–Hastings] (https://github.com/igheyas/Bayesian-Statistics/wiki/Metrolpolis-Hestings), [Gibbs sampling](https://github.com/igheyas/Bayesian-Statistics/wiki/Gibbs-Sampling)
 
 Hierarchical Bayesian Models
 
